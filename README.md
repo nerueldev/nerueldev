@@ -23,12 +23,12 @@
 - **Stack**: `Next.js 15` · `TypeScript` · `Supabase pgvector` · 로컬 e5 임베딩 · `Groq` · `GitHub Actions`
 - **Links**: [인터랙티브 데모](https://nerueldev.github.io/hfa-portfolio/) · [Repository](https://github.com/nerueldev/hfa-portfolio)
 
-### ACT · AI Career Tutor 3.0 — 대학생 AI 커리어 상담
+### [ACT · AI Career Tutor 3.0](https://github.com/nerueldev/act-portfolio) — 대학생 AI 커리어 상담
 > *인천대 사회과학대학 「Social Science Meets AI」 출품작 · 4인 팀에서 개발 전담*
 
 - **핵심 구현**: 경험 입력 → 요약 확인 → 주간 실행 과제로 이어지는 상담 흐름, 웹 검색 분기와 마감 지난 공고·인용 없는 답 서버 측 필터, 단위·통합 테스트 102개와 54문항 평가 드라이런, CI
 - **Stack**: `Node.js` · `Express` · 빌드 없는 ES 모듈 · `node --test` · `Playwright`
-- **Links**: [오프라인 데모](https://act-2-two.vercel.app)
+- **Links**: [오프라인 데모](https://act-2-two.vercel.app) · [Repository](https://github.com/nerueldev/act-portfolio)
 
 ---
 
